@@ -95,6 +95,11 @@ impl ZfsState {
         Ok(())
     }
 
+    /// All datasets in name order.
+    pub fn datasets(&self) -> Vec<&Dataset> {
+        self.datasets.values().collect()
+    }
+
     /// Datasets with snapshots enabled.
     pub fn snapshot_targets(&self) -> Vec<&Dataset> {
         self.datasets
