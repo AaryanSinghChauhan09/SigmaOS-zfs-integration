@@ -18,6 +18,23 @@ Wiki documentation is available in the SigmaOS Wiki Staging repository:
 
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging#SigmaOS-zfs-integration) - Full Wiki documentation for all SigmaOS components
 
+
+## Commands
+
+```sh
+usage: sigmaos-zfs-integration <command> [args]
+commands:
+  add <name> <kind> [mountpoint] [compression] [snapshots on|off] [retention N]
+  remove <name>
+  list
+  snapshots                datasets with snapshots enabled
+  pool <prefix>            datasets under a pool prefix (e.g. tank/)
+  validate
+  path                     state file path
+```
+
+Run `sigmaos-zfs-integration --help` (or with no arguments) for usage.
+
 ## See Also
 
 Related SigmaOS **sigmaos** repositories:
