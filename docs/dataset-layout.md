@@ -1,4 +1,4 @@
-# ZFS Dataset Layout (FreeBSD/Omarchy-inspired)
+# ZFS Dataset Layout (FreeBSD/SigmaOS-inspired)
 
 - `sigmaos/ROOT` — OS datasets (encryption optional)
 - `sigmaos/ROOT/var` — variable data
