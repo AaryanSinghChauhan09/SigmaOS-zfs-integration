@@ -275,7 +275,11 @@ mod tests {
         st.add_dataset(ds("tank/root")).unwrap();
         st.add_dataset(ds("tank/home")).unwrap();
         st.add_dataset(ds("backup/archive")).unwrap();
-        let to_remove: Vec<String> = st.by_pool("tank/").into_iter().map(|d| d.name.clone()).collect();
+        let to_remove: Vec<String> = st
+            .by_pool("tank/")
+            .into_iter()
+            .map(|d| d.name.clone())
+            .collect();
         for name in to_remove {
             st.remove_dataset(&name).unwrap();
         }

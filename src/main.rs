@@ -10,8 +10,11 @@ use std::process::exit;
 
 fn state_file() -> PathBuf {
     default_state_path().unwrap_or_else(|| {
-        let mut p = env::var_os("HOME").map(PathBuf::from).unwrap_or_else(|| PathBuf::from("/tmp"));
-        p.push(".local/share/sigmaos/zfs/state.json");
+        let mut p = env::var_os("XDG_DATA_HOME")
+            .map(PathBuf::from)
+            .or_else(|| env::var_os("HOME").map(|h| PathBuf::from(h).join(".local/share")))
+            .unwrap_or_else(|| PathBuf::from("/tmp/.local/share"));
+        p.push("sigmaos/zfs/state.json");
         p
     })
 }
@@ -71,7 +74,8 @@ fn main() {
                     };
                 }
                 if let Some(v) = args.get(6) {
-                    ds.snapshot_retention = v.parse().map_err(|_| "invalid retention".to_string())?;
+                    ds.snapshot_retention =
+                        v.parse().map_err(|_| "invalid retention".to_string())?;
                 }
                 state.add_dataset(ds).map_err(|e| e.to_string())?;
                 save(&state)?;
@@ -88,8 +92,10 @@ fn main() {
             "list" => {
                 state.validate().map_err(|e| e.to_string())?;
                 for d in state.datasets() {
-                    println!("{} [{}] {} snap={} retain={}",
-                        d.name, d.kind, d.mountpoint, d.snapshots_enabled, d.snapshot_retention);
+                    println!(
+                        "{} [{}] {} snap={} retain={}",
+                        d.name, d.kind, d.mountpoint, d.snapshots_enabled, d.snapshot_retention
+                    );
                 }
             }
             "snapshots" => {
