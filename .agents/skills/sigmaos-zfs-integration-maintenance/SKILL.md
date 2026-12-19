@@ -1,6 +1,6 @@
 ---
 name: sigmaos-zfs-integration-maintenance
-description: Maintain SigmaOS-zfs-integration (sigmaos): Maintain SigmaOS-zfs-integration implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-zfs-integration (sigmaos): Maintain SigmaOS-zfs-integration implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-zfs-integration Maintenance & Parity Skill
