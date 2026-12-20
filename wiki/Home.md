@@ -1,6 +1,6 @@
 # SigmaOS-zfs-integration
 
-SigmaOS -zfs-integration component.
+see docs/FUTURE_PLAN_DISTROS.md in the main.
 
 ## Overview
 
