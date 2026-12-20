@@ -1,5 +1,6 @@
 [component]
 name = "zfs-integration"
+description = "see docs/FUTURE_PLAN_DISTROS.md in the main"
 id = "sigmaos-zfs-integration"
 kind = "component"
 license = "GPL-3.0-or-later"
