@@ -4,7 +4,7 @@ see docs/FUTURE_PLAN_DISTROS.md in the main.
 
 ## Overview
 
-`SigmaOS-zfs-integration` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-zfs-integration` — ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-pool views, retention validation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
