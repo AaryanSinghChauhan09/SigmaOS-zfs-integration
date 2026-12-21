@@ -1,6 +1,6 @@
 # SigmaOS-zfs-integration Component Wiki
 
-SigmaOS SigmaOS-zfs-integration component
+ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-pool views, retention validation
 
 ## Overview
 
