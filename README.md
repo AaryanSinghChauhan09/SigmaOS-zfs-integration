@@ -1,7 +1,6 @@
 # SigmaOS-zfs-integration
 
-SigmaOS component: **zfs-integration** — see docs/FUTURE_PLAN_DISTROS.md in the main
-SigmaOS repository for rationale.
+ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-pool views, retention validation
 
 ## Structure
 
