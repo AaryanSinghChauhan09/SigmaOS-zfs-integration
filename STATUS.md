@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -zfs-integration component
+- **Description:** ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-pool views, retention validation
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `zfs-integration` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
