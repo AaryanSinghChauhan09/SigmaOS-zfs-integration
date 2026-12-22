@@ -6,7 +6,7 @@ ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-
 
 SigmaOS-zfs-integration is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-zfs-integration`
 
 **Depends on:** (none)
 
