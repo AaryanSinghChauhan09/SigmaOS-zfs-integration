@@ -1,5 +1,5 @@
 [component]
-name = "zfs-integration"
+name = "SigmaOS-zfs-integration"
 description = "ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-pool views, retention validation"
 id = "sigmaos-zfs-integration"
 kind = "component"
